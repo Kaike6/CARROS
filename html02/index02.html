@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja de Carros</title>
+  <link rel="stylesheet" href="../css02/index02.css">
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav class="menu">
+  <h1>Kaike</h1>
+  <button id="btnMenu" class="hamburguer">☰</button>
+
+  <ul id="abri">
+    <li><a href="#">Menu</a></li>
+    <li><a href="#">História</a></li>
+
+    <li id="menuMobile">
+      <a href="#" id="crp">Compras</a>
+      <div id="listaCompras">
+        <p id="nomeCarro"></p>
+        <p id="anoCarro"></p>
+        <p id="precoCarro"></p>
+      </div>
+    </li>
+
+    <li><a href="#">Local</a></li>
+    <li><a href="#">Contato</a></li>
+    <li><a href="#" id="btnLogin">Login</a></li>
+  </ul>
+</nav>
+
+<!-- LOGIN -->
+<div id="boxLogin">
+  <form>
+    <h1>CADASTRO</h1>
+    <label>Nome</label>
+    <input id="nome" type="text" placeholder="Nome">
+
+    <label>Senha</label>
+    <input id="senha" type="password" placeholder="Senha">
+
+    <label>Email</label>
+    <input id="email" type="email" placeholder="Email">
+
+    <button id="btnUnico" type="submit">Entrar</button>
+  <button type="button" id="btnSair">Volta</button>
+  </form>
+</div>
+  
+  <!-- PRODUTOS -->
+  <header>
+    <div class="blocox">
+
+<div class="blocox">
+
+<div class="bloco">
+  <img src="../imahens_html/gol.webp" alt="Gol">
+  <h3>Gol</h3>
+  <p>Ano: 2018</p>
+  <p>Preço: R$ 38.000</p>
+  <button id="btn1" class="botao btnComprar"
+    data-carro="Gol"
+    data-ano="2018"
+    data-preco="R$ 38.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/onix.avif" alt="Onix">
+  <h3>Onix</h3>
+  <p>Ano: 2020</p>
+  <p>Preço: R$ 52.000</p>
+  <button id="btn2" class="botao btnComprar"
+    data-carro="Onix"
+    data-ano="2020"
+    data-preco="R$ 52.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/=hb20.jpg" alt="HB20">
+  <h3>HB20</h3>
+  <p>Ano: 2019</p>
+  <p>Preço: R$ 49.000</p>
+  <button id="btn3" class="botao btnComprar"
+    data-carro="HB20"
+    data-ano="2019"
+    data-preco="R$ 49.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/civic.jpg" alt="Civic">
+  <h3>Civic</h3>
+  <p>Ano: 2017</p>
+  <p>Preço: R$ 75.000</p>
+  <button id="btn4" class="botao btnComprar"
+    data-carro="Civic"
+    data-ano="2017"
+    data-preco="R$ 75.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/corrola.jpg" alt="Corolla">
+  <h3>Corolla</h3>
+  <p>Ano: 2021</p>
+  <p>Preço: R$ 98.000</p>
+  <button id="btn5" class="botao btnComprar"
+    data-carro="Corolla"
+    data-ano="2021"
+    data-preco="R$ 98.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/creta.webp" alt="Creta">
+  <h3>Creta</h3>
+  <p>Ano: 2022</p>
+  <p>Preço: R$ 110.000</p>
+  <button id="btn6" class="botao btnComprar"
+    data-carro="Creta"
+    data-ano="2022"
+    data-preco="R$ 110.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/Argo.webp" alt="Argo">
+  <h3>Argo</h3>
+  <p>Ano: 2019</p>
+  <p>Preço: R$ 47.000</p>
+  <button id="btn7" class="botao btnComprar"
+    data-carro="Argo"
+    data-ano="2019"
+    data-preco="R$ 47.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/Polo.jpg" alt="Polo">
+  <h3>Polo</h3>
+  <p>Ano: 2020</p>
+  <p>Preço: R$ 55.000</p>
+  <button id="btn8" class="botao btnComprar"
+    data-carro="Polo"
+    data-ano="2020"
+    data-preco="R$ 55.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/Compass.webp" alt="Compass">
+  <h3>Compass</h3>
+  <p>Ano: 2021</p>
+  <p>Preço: R$ 125.000</p>
+  <button id="btn9" class="botao btnComprar"
+    data-carro="Compass"
+    data-ano="2021"
+    data-preco="R$ 125.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/Renegade.jpg" alt="Renegade">
+  <h3>Renegade</h3>
+  <p>Ano: 2018</p>
+  <p>Preço: R$ 68.000</p>
+  <button id="btn10" class="botao btnComprar"
+    data-carro="Renegade"
+    data-ano="2018"
+    data-preco="R$ 68.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/Fiesta.jpg" alt="Fiesta">
+  <h3>Fiesta</h3>
+  <p>Ano: 2016</p>
+  <p>Preço: R$ 35.000</p>
+  <button id="btn11" class="botao btnComprar"
+    data-carro="Fiesta"
+    data-ano="2016"
+    data-preco="R$ 35.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/Cronos.webp" alt="Cronos">
+  <h3>Cronos</h3>
+  <p>Ano: 2022</p>
+  <p>Preço: R$ 62.000</p>
+  <button id="btn12" class="botao btnComprar"
+    data-carro="Cronos"
+    data-ano="2022"
+    data-preco="R$ 62.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/Virtus.webp" alt="Virtus">
+  <h3>Virtus</h3>
+  <p>Ano: 2021</p>
+  <p>Preço: R$ 72.000</p>
+  <button id="btn13" class="botao btnComprar"
+    data-carro="Virtus"
+    data-ano="2021"
+    data-preco="R$ 72.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/T-Cross.webp" alt="T-Cross">
+  <h3>T-Cross</h3>
+  <p>Ano: 2023</p>
+  <p>Preço: R$ 135.000</p>
+  <button id="btn14" class="botao btnComprar"
+    data-carro="T-Cross"
+    data-ano="2023"
+    data-preco="R$ 135.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/Kicks.webp" alt="Kicks">
+  <h3>Kicks</h3>
+  <p>Ano: 2020</p>
+  <p>Preço: R$ 78.000</p>
+  <button id="btn15" class="botao btnComprar"
+    data-carro="Kicks"
+    data-ano="2020"
+    data-preco="R$ 78.000">Comprar</button>
+</div>
+
+<div class="bloco">
+  <img src="../imahens_html/Kicks.webp" alt="Kicks">
+  <h3>Kicks</h3>
+  <p>Ano: 2020</p>
+  <p>Preço: R$ 78.000</p>
+  <button id="btn15" class="botao btnComprar"
+    data-carro="Kicks"
+    data-ano="2020"
+    data-preco="R$ 78.000">Comprar</button>
+</div>
+
+
+
+  </header>
+
+  <script src="../index.js/index02.js"></script>
+</body>
+</html>

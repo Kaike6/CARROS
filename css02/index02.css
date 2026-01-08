@@ -1,0 +1,294 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: rgb(6, 6, 78);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =======================
+   MENU (DESKTOP)
+======================= */
+.menu{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  border-bottom: 2px solid white;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgb(6,6,78);
+  z-index: 1000;
+}
+
+.menu h1{
+  color: white;
+  font-size: 40px;
+}
+
+.menu ul{
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.menu ul li a{
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* BOTÃO HAMBÚRGUER */
+.hamburguer{
+  display: none;
+  font-size: 35px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* =======================
+   COMPRAS
+======================= */
+#listaCompras{
+  display: none;
+  position: absolute;
+  top: 60px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 260px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* =======================
+   LOGIN
+======================= */
+/* Container do boxLogin */
+#boxLogin {
+  display: none;             /* escondido por padrão */
+  position: fixed;           /* fica fixo na tela */
+  top: 90px;                 /* distância do topo */
+  left: 90%;                 /* coloca o lado esquerdo no meio */
+  transform: translateX(-50%); /* desloca metade da largura para a esquerda */
+  background: white;
+  padding: 20px;
+  width: 90%;
+  max-width: 300px;
+  border-radius: 10px;
+  z-index: 2000;
+  box-sizing: border-box;
+}
+
+#boxLogin.ativo {
+  display: block;
+}
+
+/* INPUT */
+#boxLogin input {
+  width: 100%;
+  padding : 10px;
+  margin-top: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* LABEL */
+#boxLogin label {
+  display: block;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* Container dos botões */
+#boxLogin .botoes {
+  display: flex;
+  gap: 10px;               /* espaço entre os botões */
+  margin-top: 20px;
+}
+
+/* BOTÕES */
+#boxLogin button {
+  flex: 1;                  /* mesmo tamanho */
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background-color: rgb(52, 204, 6);
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+  margin-top: 10px;
+  margin-left: 40px;
+
+}
+
+#boxLogin .botoes button:hover {
+  background-color: green;
+}
+
+
+/* =======================
+   PRODUTOS
+======================= */
+header{
+  margin-top: 120px;
+}
+
+.blocox{
+  display: grid;
+  grid-template-columns: repeat(4, 300px);
+  gap: 40px;
+  justify-content: center;
+  margin: 0 auto; /* ✅ CENTRALIZA O BLOCO */
+}
+
+
+.bloco{
+  background: rgb(50,50,94);
+  padding: 15px;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.bloco img{
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.botao{
+  background: rgb(52,204,6);
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.botao:hover{
+  background-color: green;
+}
+
+/* =======================
+   MEDIA QUERIES
+======================= */
+
+/* TABLET */
+@media (max-width: 1050px){
+  .blocox{
+    grid-template-columns: repeat(2, 300px);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px){
+
+  body{
+  background-color: rgb(6, 6, 78);
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 340px;
+}
+
+  /* MENU */
+  .hamburguer{
+    display: grid;
+    margin-left: 90%;
+  }
+
+  .menu{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+
+  .menu ul{
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 20px;
+    align-items: center;
+    padding-left: 2;
+
+  }
+
+  .menu ul.ativo{
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* duas colunas */
+  }
+.menu ul li a {
+  display: block; 
+  width: 90%;     
+  padding: 15px;   
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1); 
+  border-radius: 10px;
+  margin:auto; 
+  box-sizing: border-box; 
+}
+
+
+  .menu h1{
+    margin-bottom: 10px;
+    font-size: 45px;
+  }
+
+  /* PRODUTOS */
+  .blocox{
+    grid-template-columns: repeat(1, 300px);
+    padding-bottom: 30px;
+    margin-top: 40px;
+
+  }
+
+  /* LOGIN */
+  #boxLogin{
+    left: 50%;               /* coloca o box no meio da tela */
+    transform: translateX(-50%); /* desloca metade da largura para esquerda */
+    width: 90%;              /* largura do box */
+  }
+
+  #boxLogin h1{
+    text-align: center;
+  }
+
+
+  /* COMPRAS */
+  #listaCompras{
+    left: 50%;
+    transform: translateX(-50%);
+    top: 220px;
+    margin-top: 45%;
+    padding: 20px;
+  }
+  #boxLogin button {
+  flex: 1;               /* ambos com mesmo tamanho */
+  padding: 20px;
+  border-radius: 10px;
+  background-color: rgb(52, 204, 6);
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-left: 15%;
+  margin-top: 20px;
+}
+}
+
+/* MOBILE PEQUENO */
+@media (max-width: 350px){
+  .blocox{
+    grid-template-columns: repeat(1, 220px);
+  }
+
+  .menu ul li a{
+    width: 95%;
+  }
+}
