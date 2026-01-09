@@ -75,12 +75,12 @@ body{
   display: none;             /* escondido por padrão */
   position: fixed;           /* fica fixo na tela */
   top: 90px;                 /* distância do topo */
-  left: 90%;                 /* coloca o lado esquerdo no meio */
+  left: 89%;                 /* coloca o lado esquerdo no meio */
   transform: translateX(-50%); /* desloca metade da largura para a esquerda */
   background: white;
   padding: 20px;
   width: 90%;
-  max-width: 300px;
+  max-width: 310px;
   border-radius: 10px;
   z-index: 2000;
   box-sizing: border-box;
@@ -95,7 +95,7 @@ body{
   width: 100%;
   padding : 10px;
   margin-top: 10px;
-  font-size: 16px;
+  font-size: 15px;
   box-sizing: border-box;
 }
 

@@ -66,19 +66,6 @@ botoesComprar.forEach((botao) => {
   });
 });
 
-const btnA = document.getElementById("btnUnico")
-btnA.addEventListener("click", ()=> {
-const SENHA = document.getElementById("senha").value
-if(SENHA === ""){
-  alert("campo vazio")
-  return
-  }
-  if(SENHA.length <6){
-    alert("senha invalida")
-    return
-  }
-  })
-
 const btnU = document.getElementById("btnUnico");
 btnU.addEventListener("click", () => {
   const NOME = document.getElementById("nome").value;
@@ -95,4 +82,16 @@ btnU.addEventListener("click", () => {
   alert("parabens "+NOME+" o cadastro foi salvo com sucesso!");
 });
 
-
+const btnA = document.getElementById("btnUnico")
+btnA.addEventListener("click", ()=> {
+const SENHA = document.getElementById("senha").value
+if(SENHA === ""){
+  alert("campo vazio")
+  return
+  }
+  if(SENHA.length >6){
+    alert("a senha deve ter ate 6 caracteres")
+    return
+    
+  }
+  })
